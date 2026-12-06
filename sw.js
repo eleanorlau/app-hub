@@ -1,4 +1,4 @@
-const CACHE = 'app-hub-v2';
+const CACHE = 'app-hub-v3';
 const ASSETS = [
   './index.html',
   './manifest.json',
